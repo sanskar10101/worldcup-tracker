@@ -1,0 +1,15 @@
+const fixtures = [
+  "Brazil vs Spain - 8:00 PM",
+  "England vs Portugal - 10:00 PM",
+  "Germany vs Netherlands - Tomorrow"
+];
+
+const container = document.getElementById("fixtures");
+
+fixtures.forEach(match => {
+  const div = document.createElement("div");
+  div.className = "card";
+  div.style.marginBottom = "10px";
+  div.textContent = match;
+  container.appendChild(div);
+});
